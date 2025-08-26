@@ -1,0 +1,166 @@
+/* --- Estilos Generales --- */
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #121212; /* Fondo oscuro, casi negro */
+    color: #e0e0e0; /* Texto claro para contraste */
+    line-height: 1.6;
+}
+
+h1, h2 {
+    color: #00ffff; /* Cian neón como color de acento */
+    text-align: center;
+    text-shadow: 0 0 10px #00ffff; /* Efecto de brillo neón */
+}
+
+p {
+    margin: 10px 0;
+}
+
+a {
+    color: #00ffff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #00b3b3;
+}
+
+/* --- Encabezado --- */
+header {
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+    text-align: center;
+    padding: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 3em;
+    letter-spacing: 2px;
+}
+
+header p {
+    margin: 5px 0 15px;
+    font-size: 1.2em;
+    color: #b0b0b0;
+}
+
+header img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-top: 10px;
+    border: 3px solid #00ffff;
+    box-shadow: 0 0 15px #00ffff;
+}
+
+.juego img {
+  width: 300px;  /* Ajusta el ancho para que coincida con el de Street Fighter */
+  height: auto;  /* Mantiene la proporción para evitar que la imagen se vea estirada */
+}
+
+/* --- Barra de navegación --- */
+nav {
+    background-color: #242424;
+    display: flex;
+    justify-content: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu li a {
+    color: #e0e0e0;
+    padding: 15px 20px;
+    font-size: 1em;
+    display: block;
+    text-align: center;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.menu li a:hover {
+    background-color: #00ffff;
+    color: #121212;
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 2em;
+    padding: 10px;
+    cursor: pointer;
+    color: #00ffff;
+}
+
+/* --- Contenido principal --- */
+main {
+    max-width: 100px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: #1a1a1a;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+    border: 1px solid #282828;
+}
+
+/* --- Pie de página --- */
+footer {
+    background-color: #1a1a1a;
+    color: #b0b0b0;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.3);
+}
+
+/* --- Diseño responsivo para móviles --- */
+@media (max-width: 400px) {
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .menu {
+        flex-direction: column;
+        width: 50%;
+        display: none;
+    }
+
+    .menu.active {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+        align-self: flex-end;
+    }
+
+    .menu li {
+        width: 50%;
+        text-align: center;
+    }
+
+    .menu li a {
+        padding: 15px;
+        border-bottom: 1px solid #282828;
+    }
+
+    header {
+        padding: 20px;
+    }
+}
